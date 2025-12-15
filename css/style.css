@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: #2D2D2D;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.container{
+    max-width: 1196px;
+    margin: auto;
+}
+body{
+    font-family: "Epilogue", sans-serif;
+    font-size: 17;
+    color: #2D2D2D;
+}
+.btn{
+    background-color: #2D2D2D;
+    color:white;
+    padding: 24px 64px;
+    display: inline-block;
+  
+
+}
+
+
+/* header starts here */
+
+header{
+    padding: 24px 0;
+}
+header .row{
+    justify-content: space-between;
+}
+header ul{
+    gap: 24px;
+}
+
+/* banner starts here */
+
+#banner{
+    padding: 42px 0;
+}
+#banner h4{
+    font-size: 20px;
+    font-weight: 600;
+
+}
+#banner h1{
+font-size: 68px;
+font-weight: 600;
+margin: 24px 0;
+
+}
+#banner .row{
+    align-items: center;
+}
+
+#banner .bannercnt{
+    width: 60%;
+
+}
+#banner .bannerimg{
+    width: 40%;
+}
+
+#banner p{
+    margin: 48px 0;
+    line-height: 27px;
+    
+}
+#collab .row{
+    padding: 46.31px 0;
+    gap: 181.34px;
+    align-items: center;
+}
+
+#img2{
+    height: 30.74px;
+    width: 86.42px;
+   
+}
+
+#img1{
+    height: 38.21px;
+    width: 116.07px;
+}
+
+#img3{
+    height: 17.41px;
+    width: 113.11px;
+}
+
+#img4{
+    height: 46.83px;
+    width: 38.11px;
+} 
+
+#img5{
+    height: 43.67px;
+    width: 64.94px;
+}
+#collab .container{
+   
+    max-width: 1168.42px;
+    margin: auto;
+
+}
